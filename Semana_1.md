@@ -1,9 +1,12 @@
 # SEMANA 1
-Lanzamiento Iteración No 1
+
+## Lanzamiento Iteración No 1
 
 | Nombre de Equipo | Horario de reuniones |
 | -- | -- |
 |Equipo No 8|Lunes - Miercoles - Viernes 7 PM|
+
+### Conformación equipo
 
 |Apellidos | Nombres | email uniandes | Usuario github | ¿Es líder? |
 | -- | -- | -- | -- | --|
@@ -11,6 +14,8 @@ Lanzamiento Iteración No 1
 | Yirsa Aperador | Vladimir Alexander | v.yirsa@uniandes.edu.co  | alexyirsa | No |
 | Cruz Ceballos | Luis Felipe | lf.cruz2@uniandes.edu.co | lfcruz2 | No |
 | Sanchez Lopez | Juan Sebastian | js.sanchezl12@uniandes.edu.co | jsanchezl12 | No |
+
+### Reglas de Funcionamiento
 
 | Regla | Categoría | Descripción |
 | -- | -- | -- |
