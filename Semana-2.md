@@ -1,5 +1,0 @@
- Modelo Individual - GastroAPI
-
-Juan Sebastian Sanchez:
-
-![imagen](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/49e68b9b-3188-4fe0-85d2-5d8ed91e41f0)
