@@ -1,7 +1,7 @@
 # MISW4403 - Diseño y construcción de APIs - Wiki
 
 * [Semana 1](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/wiki/Semana_1)
-* Semana 2
+* [Semana 2](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/wiki/Semana_2)
 * Semana 3
 * Semana 4
 * Semana 5
