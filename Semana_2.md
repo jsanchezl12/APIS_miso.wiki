@@ -3,6 +3,7 @@
 
 
 Cardenas Jaramillo Andres Eduardo:
+![image](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99555349/8c968f01-0859-4272-ab37-439a1a4621fd)
 
 
 Yirsa Aperador Vladimir Alexander:
