@@ -4,7 +4,7 @@
 
 Cardenas Jaramillo Andres Eduardo:
 
-![DiagramaClasesApiGastronomica](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99555349/99af24ac-f5d3-43b7-bc61-0e93625c859b)
+![DiagramaClasesApiGastronomica drawio](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99555349/2bd72903-99bd-492a-98a9-66667ace34b6)
 
 
 Yirsa Aperador Vladimir Alexander:
