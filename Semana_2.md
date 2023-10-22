@@ -8,8 +8,7 @@ Cardenas Jaramillo Andres Eduardo:
 
 
 Yirsa Aperador Vladimir Alexander:
-![Diagrama de concepto](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/8cc1c682-42ab-4296-97ab-4611cda78958)
-
+<img width="981" alt="Captura de pantalla 2023-10-22 a la(s) 10 04 37 a m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/abca9c28-c11b-4df6-9020-ea01c1610f2f">
 
 Cruz Ceballos Luis Felipe:
 
