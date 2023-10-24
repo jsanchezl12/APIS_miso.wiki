@@ -22,7 +22,7 @@ Juan Sebastian Sanchez L:
 
 
 ### Modelo Conceptual Unificado
+![ModelUnificado_GastroAPI](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/ebe2f44f-1cb4-45e8-9488-1ce3df2ade88)
 
-![DiagramaClasesApiGastronomica drawio(2)](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99555349/50fbbe68-46d7-45cd-be88-dbf156d81da6)
 
 ### Video explicando decisiones de diseño
