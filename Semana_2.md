@@ -26,3 +26,4 @@ Juan Sebastian Sanchez L:
 
 
 ### Video explicando decisiones de diseño
+[Link del Video](https://youtu.be/E1ln0ADS8lA)
