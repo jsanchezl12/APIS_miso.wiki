@@ -5,6 +5,7 @@ Cardenas Jaramillo Andres Eduardo:
 
 # Valoración Individual - Alexander Yirsa
 | Pregunta | Valoración |
+| --------- | ---------- |
 | Mi disponibilidad durante el ciclo para atender las tareas del proyecto fue (califique de 1 a 5 donde 5 corresponde a una alta disponibilidad) | |
 | Mi contribución al trabajo del equipo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a un desempeño superior) | |
 | La calidad de mi trabajo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a una alta calidad) | |
