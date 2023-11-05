@@ -1,11 +1,20 @@
 # Designacion Entidades
 
-|Integrante | Entidades|
+|Integrante | Entidades y Asociaciones|
 |-----------|----------|
 | Alexander Yirsa | Ingrediente, Restaurante|
 | Andres Cardenas | Region, Pais |
 | Luis Cruz | Receta, Producto |
 | Juan Sebastian Sanchez L. | CulturaGastronomica |
+
+# Ejecucion Proyecto
+<img width="860" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/61ab110c-c0cd-4523-b7b5-a863acb682ad">
+
+<img width="371" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/2ce8c777-1c38-4426-8f6d-99409f8b1216">
+
+# Ejecucion de Pruebas
+<img width="1067" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/8bf50d35-5cce-4c89-bbe3-933eba717f4c">
+
 
 # Retrospectiva DAKI
 
