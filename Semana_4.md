@@ -3,6 +3,9 @@
 Cardenas Jaramillo Andres Eduardo:
 ![image](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99555349/ddea9869-0849-401e-aabf-6d4611ebd6ca)
 
+Vladimir Alexander Yirsa A
+<img width="1402" alt="Captura de pantalla 2023-11-04 a la(s) 9 29 35 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/815afcee-4855-470f-9286-5470ee3e9cf6">
+
 # Valoración Individual - Andres Eduardo Cardenas
 | Pregunta | Valoración |
 | --------- | ---------- |
