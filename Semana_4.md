@@ -1,3 +1,12 @@
+# Designacion Entidades
+
+|Integrante | Entidades|
+|-----------|----------|
+| Alexander Yirsa | Ingrediente, Restaurante|
+| Andres Cardenas | Region, Pais |
+| Luis Cruz | Receta, Producto |
+| Juan Sebastian Sanchez L. | CulturaGastronomica |
+
 # Retrospectiva DAKI
 
 Cardenas Jaramillo Andres Eduardo:
@@ -5,6 +14,10 @@ Cardenas Jaramillo Andres Eduardo:
 
 Vladimir Alexander Yirsa A
 <img width="1402" alt="Captura de pantalla 2023-11-04 a la(s) 9 29 35 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/815afcee-4855-470f-9286-5470ee3e9cf6">
+
+Sanchez Lopez Juan Sebastian
+<img width="1315" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/dde5891d-a1fc-4b70-b5f7-838168ab5643">
+
 
 # Valoración Individual - Andres Eduardo Cardenas
 | Pregunta | Valoración |
@@ -22,13 +35,13 @@ Vladimir Alexander Yirsa A
 | La calidad de mi trabajo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a una alta calidad) | 4.0 |
 | Durante el ciclo, me ocupe de realizar la planeación y ejecución de las actividades semana a semana y de registrarlas en el Kanban (califique de 1 a 5 donde 5 corresponde a una alta ocupación) | 5.0 |
 
-# Valoración Individual - Juan Sebastian Sanchez
+# Valoración Individual - Juan Sebastian Sanchez L.
 | Pregunta | Valoración |
 | --------- | ---------- |
-| Mi disponibilidad durante el ciclo para atender las tareas del proyecto fue (califique de 1 a 5 donde 5 corresponde a una alta disponibilidad) | |
-| Mi contribución al trabajo del equipo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a un desempeño superior) | |
-| La calidad de mi trabajo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a una alta calidad) | |
-| Durante el ciclo, me ocupe de realizar la planeación y ejecución de las actividades semana a semana y de registrarlas en el Kanban (califique de 1 a 5 donde 5 corresponde a una alta ocupación) | |
+| Mi disponibilidad durante el ciclo para atender las tareas del proyecto fue (califique de 1 a 5 donde 5 corresponde a una alta disponibilidad) | 4.5 |
+| Mi contribución al trabajo del equipo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a un desempeño superior) | 5 |
+| La calidad de mi trabajo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a una alta calidad) | 5 |
+| Durante el ciclo, me ocupe de realizar la planeación y ejecución de las actividades semana a semana y de registrarlas en el Kanban (califique de 1 a 5 donde 5 corresponde a una alta ocupación) | 4.5 |
 
 # Valoración Individual - Luis Felipe Cruz
 | Pregunta | Valoración |
