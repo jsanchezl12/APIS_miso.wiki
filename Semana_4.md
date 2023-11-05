@@ -30,7 +30,9 @@ Sanchez Lopez Juan Sebastian
 Luis Felipe Cruz Ceballos
 <img width="1315" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/ce73bcbb-3247-4315-b215-8e9bde8e1672">
 
+## DAKI Grupal Consolidada
 
+<img width="1246" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/9e3562dd-7d6f-43da-8510-8a84492bcd06">
 
 # Valoración Individual - Andres Eduardo Cardenas
 | Pregunta | Valoración |
