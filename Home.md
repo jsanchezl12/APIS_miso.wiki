@@ -6,6 +6,6 @@
 * [Semana 4](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/wiki/Semana_4)
 * [Semana 5](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/wiki/Semana_5)
 * [Semana 6](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/wiki/Semana_6)
-* Semana 7
+* [Semana 7](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/wiki/Semana_7)
 * Semana 8
 
