@@ -3,7 +3,13 @@
 <img width="949" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/5223117d-07d1-4b22-9b47-932b4b2d80cf">
 <img width="1419" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/d21bb709-33fd-43f1-b6a7-4718a8ae8ff4">
 
+* Ingredientes
+<img width="1447" alt="Captura de pantalla 2023-11-23 a la(s) 7 43 05 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/8398bbc2-5101-464c-bf74-629d5e0b3919">
+<img width="1437" alt="Captura de pantalla 2023-11-23 a la(s) 7 43 53 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/7f3ed0f9-1392-407f-b4ee-f5914bcb352e">
 
+* Restaurantes
+<img width="1442" alt="Captura de pantalla 2023-11-23 a la(s) 7 44 55 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/75702a16-65c4-43a8-9772-524686cb4a25">
+<img width="1442" alt="Captura de pantalla 2023-11-23 a la(s) 7 45 18 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/cb66ebcb-3c60-4aeb-826c-743d41357f3b">
 
 # Evidencias Pruebas JMeter
 * Cultura Gastronomica
