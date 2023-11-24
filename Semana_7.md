@@ -44,4 +44,12 @@
 
 * Como se puede observar en las anteriores imagenes en el caso del Api de Restaurantes la primera solicitud fue de 1127 ms y la última pasó a 402 ms
 
+* Evidencias JMeter con SQLlite
+- Restaurantes
+
+<img width="1380" alt="Captura de pantalla 2023-11-23 a la(s) 8 57 03 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/c6395cc5-7e2a-4dca-b6ee-c7ec00597a0c">
+<img width="1380" alt="Captura de pantalla 2023-11-23 a la(s) 8 57 11 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/53c37224-b6a0-42d2-a0ff-8be7ea56761e">
+
+* Podemos ver en las anteriores imágenes que al hacer uso de la BD que almacena el caché, en la solicitud inicial se tuvo un tiempo de 605 ms y la final de 292, mejorando mucho más los tiempos en relación al ejercicio sin la BD que guarda la caché.
+
 <img width="1384" alt="Captura de pantalla 2023-11-23 a la(s) 8 03 40 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/5cd34c89-16dc-4fb5-8e01-2976269db5a9">
