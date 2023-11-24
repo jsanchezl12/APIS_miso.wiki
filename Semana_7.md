@@ -25,3 +25,9 @@
 <img width="1385" alt="Captura de pantalla 2023-11-23 a la(s) 7 48 43 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/0d49bf5d-ef71-4511-b26a-ea3173afeb3b">
 <img width="1392" alt="Captura de pantalla 2023-11-23 a la(s) 7 48 57 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/8234cca3-0fb5-494f-8bbe-7f08fa3b50a8">
 <img width="1384" alt="Captura de pantalla 2023-11-23 a la(s) 7 49 25 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/b47031f1-96db-4a74-8b7b-247b78ee0a6e">
+
+* Restaurantes
+<img width="1387" alt="Captura de pantalla 2023-11-23 a la(s) 8 03 02 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/332d0f90-1c2b-4412-b8c3-30b24bdcee4d">
+<img width="1394" alt="Captura de pantalla 2023-11-23 a la(s) 8 03 26 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/118ce65d-a98e-4628-b467-80badcd53715">
+<img width="1366" alt="Captura de pantalla 2023-11-23 a la(s) 8 03 35 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/54715934-adab-4f27-8b67-e74b6595ca5c">
+<img width="1384" alt="Captura de pantalla 2023-11-23 a la(s) 8 03 40 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/5cd34c89-16dc-4fb5-8e01-2976269db5a9">
