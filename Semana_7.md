@@ -27,6 +27,13 @@
 <img width="1384" alt="Captura de pantalla 2023-11-23 a la(s) 7 49 25 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/b47031f1-96db-4a74-8b7b-247b78ee0a6e">
 <img width="1385" alt="Captura de pantalla 2023-11-23 a la(s) 8 19 01 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/5df23b58-af62-4ded-a49c-ad8086bd576a">
 
+* Evidencias JMeter con SQLlite
+- Ingredientes
+<img width="1378" alt="Captura de pantalla 2023-11-23 a la(s) 8 47 33 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/e2d3a961-72b2-47a9-9484-39173a2225ee">
+<img width="1384" alt="Captura de pantalla 2023-11-23 a la(s) 8 47 47 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/9ef00bc9-2545-4a34-b0d1-91f102330e56">
+
+* Podemos ver en las anteriores imágenes que la hacer uso de la BD que almacena el caché en la solicitud inicial se tuvo un tiempo de 565 ms y la final de 195, mejorando mucho más los tiempos en relación al ejercicio sin la BD que guarda la caché.
+
 * Como se puede observar en las anteriores imágenes en el caso del Api de Ingredientes la primera solicitud fue de 686 ms y la última pasó a 27 ms
 
 * Restaurantes
