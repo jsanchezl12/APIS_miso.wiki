@@ -30,4 +30,6 @@
 <img width="1387" alt="Captura de pantalla 2023-11-23 a la(s) 8 03 02 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/332d0f90-1c2b-4412-b8c3-30b24bdcee4d">
 <img width="1394" alt="Captura de pantalla 2023-11-23 a la(s) 8 03 26 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/118ce65d-a98e-4628-b467-80badcd53715">
 <img width="1366" alt="Captura de pantalla 2023-11-23 a la(s) 8 03 35 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/54715934-adab-4f27-8b67-e74b6595ca5c">
+<img width="1385" alt="Captura de pantalla 2023-11-23 a la(s) 8 13 51 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/a3db5d12-d9fd-450e-ab96-3bf9652f09cb">
+* Como se puede observar en las anteriores imagenes en el caso del Api de Restaurantes se puede evidenciar que la primera solicitud fue de 1127 ms y la última pasó a 402 ms
 <img width="1384" alt="Captura de pantalla 2023-11-23 a la(s) 8 03 40 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/5cd34c89-16dc-4fb5-8e01-2976269db5a9">
