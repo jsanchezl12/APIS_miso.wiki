@@ -23,8 +23,11 @@
 <img width="1390" alt="Captura de pantalla 2023-11-23 a la(s) 7 47 53 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/d07621b0-2fe8-4770-86cf-9249f5148d88">
 <img width="1386" alt="Captura de pantalla 2023-11-23 a la(s) 7 48 06 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/7a32b260-dc82-4ba1-a47d-17874798cda9">
 <img width="1385" alt="Captura de pantalla 2023-11-23 a la(s) 7 48 43 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/0d49bf5d-ef71-4511-b26a-ea3173afeb3b">
-<img width="1392" alt="Captura de pantalla 2023-11-23 a la(s) 7 48 57 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/8234cca3-0fb5-494f-8bbe-7f08fa3b50a8">
+<img width="1386" alt="Captura de pantalla 2023-11-23 a la(s) 8 18 52 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/8a5d11aa-5162-4c3b-bffb-e59daf139c1a">
 <img width="1384" alt="Captura de pantalla 2023-11-23 a la(s) 7 49 25 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/b47031f1-96db-4a74-8b7b-247b78ee0a6e">
+<img width="1385" alt="Captura de pantalla 2023-11-23 a la(s) 8 19 01 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/5df23b58-af62-4ded-a49c-ad8086bd576a">
+
+* Como se puede observar en las anteriores imágenes en el caso del Api de Ingredientes la primera solicitud fue de 686 ms y la última pasó a 27 ms
 
 * Restaurantes
 <img width="1387" alt="Captura de pantalla 2023-11-23 a la(s) 8 03 02 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/332d0f90-1c2b-4412-b8c3-30b24bdcee4d">
