@@ -18,3 +18,10 @@
 <img width="1190" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/7a4b9d58-0a97-4b90-ac95-ea33be4800ed">
 <img width="1128" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/1d2145e6-a5a8-408a-b207-2adece02bda7">
 <img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/48488daa-2659-4f5a-9c0c-e2ea5592f092">
+
+* Ingredientes
+<img width="1390" alt="Captura de pantalla 2023-11-23 a la(s) 7 47 53 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/d07621b0-2fe8-4770-86cf-9249f5148d88">
+<img width="1386" alt="Captura de pantalla 2023-11-23 a la(s) 7 48 06 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/7a32b260-dc82-4ba1-a47d-17874798cda9">
+<img width="1385" alt="Captura de pantalla 2023-11-23 a la(s) 7 48 43 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/0d49bf5d-ef71-4511-b26a-ea3173afeb3b">
+<img width="1392" alt="Captura de pantalla 2023-11-23 a la(s) 7 48 57 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/8234cca3-0fb5-494f-8bbe-7f08fa3b50a8">
+<img width="1384" alt="Captura de pantalla 2023-11-23 a la(s) 7 49 25 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/b47031f1-96db-4a74-8b7b-247b78ee0a6e">
