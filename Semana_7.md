@@ -11,6 +11,12 @@
 <img width="1442" alt="Captura de pantalla 2023-11-23 a la(s) 7 44 55 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/75702a16-65c4-43a8-9772-524686cb4a25">
 <img width="1442" alt="Captura de pantalla 2023-11-23 a la(s) 7 45 18 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/cb66ebcb-3c60-4aeb-826c-743d41357f3b">
 
+* Productos && Recetas
+![Capture](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/0516ba3a-9e19-4342-849d-8417a6d7cd84)
+![Capture2](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/056f9ead-3256-4dac-a274-36d60b4ed649)
+![Capture3](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/77410f3e-fa68-4427-b0e9-c645711b8565)
+![Capture4](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/e9067d2d-064a-41ff-8a00-9376c05166d7)
+
 # Evidencias Pruebas JMeter
 * Cultura Gastronomica
 <img width="1168" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/4409fcc8-f57c-4dbd-8cab-d0a2f011b3a2">
@@ -53,3 +59,24 @@
 * Podemos ver en las anteriores imágenes que al hacer uso de la BD que almacena el caché, en la solicitud inicial se tuvo un tiempo de 605 ms y la final de 292, mejorando mucho más los tiempos en relación al ejercicio sin la BD que guarda la caché.
 
 <img width="1384" alt="Captura de pantalla 2023-11-23 a la(s) 8 03 40 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/5cd34c89-16dc-4fb5-8e01-2976269db5a9">
+
+
+* Productos
+- Evidencias JMeter con SQLlite
+![Capture5](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/6834dfeb-4631-4904-869d-fea2d4b23e8a)
+![Capture6](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/4ece0c17-d174-46a6-83c6-64a73447c43e)
+![Capture7](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/4f83590d-26b3-403b-930d-e5b972ebb8a4)
+![Capture8](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/a6e24e23-51a1-4994-ad37-b4c54c6c60b5)
+
+* Podemos ver en las anteriores imágenes que al hacer uso de la BD que almacena el caché, en la solicitud inicial se tuvo un tiempo de **536 ms** y la final de **185 ms**, mejorando mucho más los tiempos en relación al ejercicio sin la BD que guarda la caché.
+
+* Recetas
+- Evidencias JMeter con SQLlite
+![Capture9](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/18e3a046-7429-40f0-af85-cf4aafd92bae)
+![Capture10](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/96aca107-0f76-44ee-94bb-5157ffb78244)
+![Capture11](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/c3697a21-c4f1-41a1-9bcf-6b3872e44e98)
+![Capture12](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/9f6f9325-9d02-460f-a173-aa5820e248b3)
+
+* Podemos ver en las anteriores imágenes que al hacer uso de la BD que almacena el caché, en la solicitud inicial se tuvo un tiempo de **215 ms**  y la final de **27 ms**, mejorando mucho más los tiempos en relación al ejercicio sin la BD que guarda la caché.
+
+
