@@ -11,7 +11,11 @@
 <img width="1442" alt="Captura de pantalla 2023-11-23 a la(s) 7 44 55 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/75702a16-65c4-43a8-9772-524686cb4a25">
 <img width="1442" alt="Captura de pantalla 2023-11-23 a la(s) 7 45 18 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/cb66ebcb-3c60-4aeb-826c-743d41357f3b">
 
-* Productos && Recetas
+* **Productos && Recetas**
+> Evidencia del uso de la funcionalidad personalizada para truncar los datos de la db, cargarlos y iniciar la aplicacion, esta se ejecuta con el comando 
+
+```npm run start:loadDataStart```
+
 ![Capture](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/0516ba3a-9e19-4342-849d-8417a6d7cd84)
 ![Capture2](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/056f9ead-3256-4dac-a274-36d60b4ed649)
 ![Capture3](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/77410f3e-fa68-4427-b0e9-c645711b8565)
