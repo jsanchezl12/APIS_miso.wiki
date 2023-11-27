@@ -11,6 +11,13 @@
 <img width="1442" alt="Captura de pantalla 2023-11-23 a la(s) 7 44 55 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/75702a16-65c4-43a8-9772-524686cb4a25">
 <img width="1442" alt="Captura de pantalla 2023-11-23 a la(s) 7 45 18 p m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/cb66ebcb-3c60-4aeb-826c-743d41357f3b">
 
+* Region
+<img width="950" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/8b886f7f-b8cf-4521-b25b-2bcac7123c82">
+
+* Pais
+<img width="952" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/24892b22-ff2f-460c-84af-e00d5776bfb7">
+
+
 * **Productos && Recetas**
 > Evidencia del uso de la funcionalidad personalizada para truncar los datos de la db, cargarlos y iniciar la aplicacion, esta se ejecuta con el comando 
 
@@ -82,5 +89,20 @@
 ![Capture12](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/9f6f9325-9d02-460f-a173-aa5820e248b3)
 
 * Podemos ver en las anteriores imágenes que al hacer uso de la BD que almacena el caché, en la solicitud inicial se tuvo un tiempo de **215 ms**  y la final de **27 ms**, mejorando mucho más los tiempos en relación al ejercicio sin la BD que guarda la caché.
+
+* Region
+<img width="1304" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/762b499c-ff78-4a69-8061-007346a620eb">
+<img width="1270" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/5b995c96-c79d-4b4e-aebb-fcc7169f84a9">
+* En la solicitud inicial se tuvo un tiempo de **120 ms**  y la final de **16 ms**, mejorando mucho más los tiempos en relación al ejercicio sin la BD que guarda la caché.
+
+* Pais
+<img width="1438" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/d6200eef-6538-406d-92e8-65f270165b4e">
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/73e99177-fcf1-4db7-8373-921763eef64b">
+* En la solicitud inicial se tuvo un tiempo de **405 ms**  y la final de **14 ms**, mejorando mucho más los tiempos en relación al ejercicio sin la BD que guarda la caché.
+
+* CulturaGastronomica_Recetas
+<img width="1438" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/e04700cc-1cd6-4219-a3e5-33f558bcf9f7">
+<img width="1437" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/9a3f5b4b-00f3-4712-bb23-d47da8511d7f">
+* En la solicitud inicial se tuvo un tiempo de **117 ms**  y la final de **7 ms**, mejorando mucho más los tiempos en relación al ejercicio sin la BD que guarda la caché.
 
 
