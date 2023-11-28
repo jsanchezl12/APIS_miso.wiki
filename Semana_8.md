@@ -17,3 +17,20 @@
 ### Eliminar Restaurante
 <img width="1725" alt="Captura de pantalla 2023-11-28 a la(s) 9 34 58 a m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/174758f6-0a6c-4d5f-81cc-5123d16c1dc2">
 
+## Ingredientes
+
+### Todos los ingredientes
+<img width="1726" alt="Captura de pantalla 2023-11-28 a la(s) 9 58 09 a m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/7f1e93d4-d718-4d4a-9a17-8d444f87b65f">
+
+### Ingrediente especifico
+<img width="1722" alt="Captura de pantalla 2023-11-28 a la(s) 11 30 16 a m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/96458867-2124-4d38-8e82-98a688ce6a11">
+
+### Crear Ingrediente
+<img width="1723" alt="Captura de pantalla 2023-11-28 a la(s) 11 31 52 a m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/2798950c-4e54-4f49-8d5c-6efb98898537">
+
+### Actualizar Ingrediente
+<img width="1724" alt="Captura de pantalla 2023-11-28 a la(s) 11 35 38 a m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/1d9e85a3-6130-49d8-9f84-b311dc03460b">
+
+### Eliminar Ingrediente
+<img width="1724" alt="Captura de pantalla 2023-11-28 a la(s) 11 36 06 a m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/fe563323-74d8-43bc-af49-a74d32a5eb7a">
+
