@@ -41,3 +41,39 @@
 ### Eliminar Ingrediente
 <img width="1724" alt="Captura de pantalla 2023-11-28 a la(s) 11 36 06 a m" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99101760/fe563323-74d8-43bc-af49-a74d32a5eb7a">
 
+---------------------------------
+## Producto
+
+### Todos los productos
+![productos_001](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/ccaf8b99-68b9-495f-a8fa-d7dabf51d1e3)
+
+### Producto especifico
+![productos_002](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/d4b91255-c4db-4330-8ace-cf3fc2ddd2c4)
+
+### Crear Producto
+![productos_003](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/4ca02c94-4131-421d-ba18-6d78a3e6b1c8)
+
+### Actualizar Producto
+![productos_004](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/74706023-b86c-454b-a37a-ae125dad7f28)
+
+### Eliminar Producto
+![productos_005](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/511c33be-b4db-4b40-ae7c-0577792967ec)
+
+---------------------------------
+## Receta
+
+### Todos los recetas
+![recetas_001](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/42dc7460-2968-408e-93d1-d96ea503734a)
+
+### Receta especifica
+![recetas_002](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/2d89ef65-07d4-47ad-88d2-36b04fb04a63)
+
+### Crear Receta
+![recetas_003](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/18749467-20e7-4bd4-81d5-c0fe3ea36b88)
+
+### Actualizar Receta
+![recetas_004](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/32201726-5459-45a6-a46b-8a4b14e4af21)
+
+### Eliminar Receta
+![recetas_005](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/42f449e4-65f1-47d6-8956-20df0f36cf3d)
+
