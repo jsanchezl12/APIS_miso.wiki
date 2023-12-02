@@ -82,3 +82,40 @@
 ### Eliminar Receta
 ![recetas_005](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/99548876/42f449e4-65f1-47d6-8956-20df0f36cf3d)
 
+---------------------------------
+## Pais
+
+### Todos los paises
+<img width="1436" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/d194d18b-7e03-4d9c-9541-ebc8175752c7">
+
+### Pais especifico
+<img width="1437" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/f3262dfc-3798-4d01-8279-4311dce8fa2f">
+
+### Crear Pais
+<img width="1438" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/0b6f5cf1-1570-4f47-a353-9e4b5cf7a944">
+
+### Actualizar Pais
+<img width="1437" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/5a2c7b3d-bd89-4dd6-81c1-95d832107394">
+
+### Eliminar Pais
+<img width="1438" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/2f7cf65d-21c2-464e-8d84-58aa1296ca39">
+
+---------------------------------
+## Region
+
+### Todas las regiones
+<img width="1436" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/8899ece9-9b66-4de6-948d-889a3f4cc694">
+
+### Region especifica
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/7142fe21-cb70-49f1-a134-91611328b898">
+
+### Crear Region
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/b7b39b53-ac4d-4e80-9e9e-8b2d3fd24fe3">
+
+### Actualizar Region
+<img width="1437" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/da95807d-e1f7-4f31-b259-3ec301dc9ce6">
+
+### Eliminar Region
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/7f8bc22f-594f-4520-b541-5c9f2c8b7304">
+
+
