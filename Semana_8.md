@@ -118,4 +118,79 @@
 ### Eliminar Region
 <img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/7f8bc22f-594f-4520-b541-5c9f2c8b7304">
 
+---------------------------------
+## Cultura Gastronomica
+
+### Todas las culturas gastronomicas
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/7a6bf85c-bfe1-469c-90bf-d99d72f0a3de">
+
+### Cultura Gastronomica especifica
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/720d72ee-1e0e-4dbc-86f2-ab7893098286">
+
+### Crear Cultura Gastronomica
+<img width="1439" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/dbc9ae1d-005f-4efd-b2c0-d26c21dd8260">
+
+### Actualizar Cultura Gastronomica
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/b3b1fca1-ea69-4acd-90f2-0d0318b88eed">
+
+### Eliminar Cultura Gastronomica
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/91977f32-e586-430c-aa8b-5b976e1f427c">
+
+---------------------------------
+
+# Asociaciones
+
+## Cultura Gastronomica - Pais
+### Pais por id GastroCulture
+<img width="1438" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/63893979-8461-4608-b2f1-7c01648f2710">
+
+### Pais por id GastroCulture id Pais
+<img width="1437" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/2f345227-6f43-4ba5-9b87-6c7affd2cada">
+
+### Asociar un pais a una GastroCulture
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/e988f1ae-1a04-4e0b-84ce-6e17bd994f96">
+
+### Borrar asociacion de un pais a una GastroCulture
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/454bad19-e873-449d-9c35-6f6fcbd94848">
+
+## Cultura Gastronomica - Producto
+### Producto por id GastroCulture
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/72359447-ab33-4577-b6f9-bb6eefbf9ccc">
+
+### Producto por id GastroCulture id Producto
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/2f313d48-e680-4635-aba2-2aff9ceaeec0">
+
+### Asociar un Producto a una GastroCulture
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/01e620b2-00e7-4771-a0cf-3af7f207936a">
+
+### Borrar asociacion de un Producto a una GastroCulture
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/487b0773-0c76-4aae-aa14-35a6299133db">
+
+## Cultura Gastronomica - Receta
+### Recetas por id GastroCulture
+<img width="1439" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/f84cad0e-baa8-43b3-9d49-f96c9fa8fe56">
+
+### Receta por id GastroCulture id Receta
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/ef6276ff-a716-42b9-83c3-7664e67dac94">
+
+### Asociar una Receta a una GastroCulture
+<img width="1433" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/7097d41d-e38e-4f79-ba07-7d537300c1dc">
+
+### Borrar asociacion de una Receta a una GastroCulture
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/523dc2aa-78a7-48b6-be50-f4d546029cd7">
+
+## Cultura Gastronomica - Restaurante
+### Restaurante por id GastroCulture
+<img width="1436" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/b0e154b3-89d0-437b-809c-b4fa2ada7b00">
+
+### Restaurante por id GastroCulture id Restaurante
+<img width="1439" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/46d565ef-0a0a-46e3-81b7-f2d1f1659548">
+
+### Asociar un Restaurante a una GastroCulture
+<img width="1438" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/d890ad06-e685-4c72-bd91-61f39df84c6f">
+
+### Borrar asociacion de un Restaurante a una GastroCulture
+<img width="1440" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/0f954062-d0d8-4fc1-a61a-9a63773f535b">
+
+
 
