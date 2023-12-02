@@ -1,6 +1,11 @@
 # Retrospectiva Starfish - Lecciones Aprendidas
 [Link Tablero Miro Retro](https://miro.com/app/board/uXjVNIZigoc=/)
 
+<img width="782" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/049ececa-8427-4344-ada4-754b1c104e49">
+
+<img width="285" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/94bb1408-817d-4bde-a253-51668e68320a">
+
+
 # Metricas
 ![imagen](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/70e9facd-d347-4ab6-bc7f-49d8d728420f)
 
