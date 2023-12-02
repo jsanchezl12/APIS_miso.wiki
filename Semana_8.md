@@ -1,3 +1,10 @@
+# Retrospectiva Starfish - Lecciones Aprendidas
+[Link Tablero Miro Retro](https://miro.com/app/board/uXjVNIZigoc=/)
+
+# Metricas
+![imagen](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/70e9facd-d347-4ab6-bc7f-49d8d728420f)
+
+
 # Evidencias GraphQL
 
 ## Restaurantes
