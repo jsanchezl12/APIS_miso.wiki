@@ -11,6 +11,10 @@
 # Metricas
 ![imagen](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/70e9facd-d347-4ab6-bc7f-49d8d728420f)
 
+### Pruebas
+
+<img width="1052" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/165ca7a9-3cb2-4762-a044-75a3649adb2c">
+
 
 # Evidencias GraphQL
 
