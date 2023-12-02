@@ -10,6 +10,7 @@
 
 # Metricas
 ![imagen](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/70e9facd-d347-4ab6-bc7f-49d8d728420f)
+<img width="1069" alt="imagen" src="https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202315_E08/assets/98674577/11aaa56a-a353-4fae-bc14-158fa90bed4f">
 
 ### Pruebas
 
