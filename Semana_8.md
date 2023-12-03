@@ -1,5 +1,5 @@
 # Video Explicativo Proyecto
-[Link Video](#)
+[Link Video](https://youtu.be/Suz6CM3sRYw)
 # Retrospectiva Starfish - Lecciones Aprendidas
 [Link Tablero Miro Retro](https://miro.com/app/board/uXjVNIZigoc=/)
 
